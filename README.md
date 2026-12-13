@@ -2,7 +2,8 @@
  
  
 - **I’m a Full Stack Web Developer 🔭**
-- Working as an Intern at Pivot Path Private Limited
+- Associate Software Engineer at Pivot Path Private Limited
+- Completed 4 Months Internship at Pivot Path Private Limited
 - Completed 1 Year of Internship as React Developer at Vizion Systems
 - Preparing for SDE Roles
   
@@ -11,7 +12,7 @@
 - 📄 Resume: [View my Resume](https://drive.google.com/file/d/163bTQHMhvRNiAQIKtNQikqPGqy-tJ_xd/view?usp=sharing)
 <h3 align="left">Tech Stack:</h3>
  
-React.js | TypeScript | JavaScript | Redux | Material UI | Node.js | Express.js | Spring Boot | PostgreSQL | MongoDB | Firebase | Docker | GitHub Actions | AWS | Linux | Git
+React.js | TypeScript | JavaScript | Redux | Material UI | Node.js | Express.js | Spring Boot | PostgreSQL | MongoDB | Firebase | Docker | GitHub Actions | AWS | Linux | Git | Rust
  
 <h3 align="left">Connect with me:</h3>
  
